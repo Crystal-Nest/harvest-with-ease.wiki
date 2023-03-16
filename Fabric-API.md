@@ -20,7 +20,7 @@ WIP
 This event is fired only server-side right after all the harvesting related actions are taken (the right-click harvest succeeded).
 This event only serves as a hook for other mods to execute some code after right-click harvesting.
 
-## Events phases
+## Event phases
 There are 3 phases for each event:
 * `HarvestWithEaseEvents#PRIORITY_PHASE` for listeners that should be executed first, taking priority over others.
 * `Event#DEFAULT_PHASE` for listeners that do not need neither to be executed first or last.
