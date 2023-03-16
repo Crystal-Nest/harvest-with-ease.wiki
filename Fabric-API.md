@@ -3,7 +3,8 @@ This event is fired when checking whether the player can harvest the right-click
 When the event fires, the right-clicked block will have been already verified as a crop block, meaning it is either a subclass of `CropBlock`, `NetherWartBlock`, `CocoaBlock` or its identifier is one of the items inside the crops property of this mod configuration file.
 
 The last parameter passed to the listeners of this event is an instance of `HarvestCheckEvent`. It allows to cancel the event, preventing further processing from other listeners, and to peek at the current value that would be returned by this event when terminating.  
-The return value of your listener is what allows the player to right-click harvest and defaults to `true`. Be aware that, unless you cancel the event by calling `setCanceled(boolean)`, execution by other listeners may change the final return value.
+The return value of your listener is what allows the player to right-click harvest and defaults to `true`. Be aware that, unless you cancel the event by calling `setCanceled(boolean)`, execution by other listeners may change the final return value.  
+Basically what you return is either going to be passed as the current result value to the next listener or, if there are no other listeners, is just going to be returned. If you cancel the event, your return value is guaranteed to be the final return value.
 
 Note that, when this event fires, the age of the crop won't have been determined yet, so even if true is returned at the end of this event, the right-click harvest may not happen.  
 Note also that this is the only event that fires on both server and client, unlike all other events that fire only server-side, so make sure to return and/or cancel the event the same on both times to avoid desynchronization.
@@ -14,7 +15,14 @@ This event only serves as a hook for other mods to execute some code before righ
 If you wish to prevent the harvest use the [`HARVEST_CHECK` event](#harvest_check-event).
 
 ## `HARVEST_DROPS` event
-WIP
+This event is fired only server-side when collecting the harvest drops to drop.  
+The default drops are calculated before dispatching the event and already have the one seed, the one that would be needed to replant, removed.
+
+The last parameter passed to the listeners of this event is an instance of `HarvestDropsEvent`. It allows to cancel the event, preventing further processing from other listeners, and to peek at the current value that would be returned by this event when terminating.  
+The return value of your listener is the drops to drop, defaulting to what stated above. Be aware that, unless you cancel the event by calling `setCanceled(boolean)`, execution by other listeners may change the final return value.  
+Basically what you return is either going to be passed as the current result value to the next listener or, if there are no other listeners, is just going to be returned. If you cancel the event, your return value is guaranteed to be the final return value.
+
+Note that this event is fired **before** resetting the crop age.
 
 ## `AFTER_HARVEST` event
 This event is fired only server-side right after all the harvesting related actions are taken (the right-click harvest succeeded).
