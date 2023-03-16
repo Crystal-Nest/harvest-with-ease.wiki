@@ -34,7 +34,7 @@ If you wish to prevent the harvest use the [`RightClickHarvestCheck` event](#rig
 This event is fired only server-side when collecting the harvest drops to drop.  
 The default drops are calculated before dispatching the event and already have the one seed, the one that would be needed to replant, removed.
 
-`HarvestDrops#drops` is where the current list of drops is stored, be aware that further computations may change the elements in it. Since `HarvestDrops#drops` is public and final, it is possible to operate with it as with any other `List` while granting it's never going to be null.  
+`HarvestDrops#drops` is where the current list of drops is stored, be aware that further computations may change the elements in it. Since `HarvestDrops#drops` is public and final, it is possible to operate with it as with any other `List` while granting it's never going to be `null`.  
 If you wish to prevent further changes to the list of drops by other mods that may be subscribed to the event, the event is cancelable and canceling it will avoid further computations.
 
 Note that this event is fired **before** resetting the crop age.
