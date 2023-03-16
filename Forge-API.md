@@ -14,7 +14,7 @@ This event is fired when checking whether the player can harvest the right-click
 When the event fires, the right-clicked block will have been already verified as a crop block, meaning it is either a subclass of `CropBlock`, `NetherWartBlock`, `CocoaBlock` or its resource location is one of the items inside the `crops` property of this mod configuration file.
 
 By setting the `RightClickHarvestCheck#success` to `false` you will prevent entirely the harvest, unless some other mods sets it back to `true`.  
-The event is cancelable, so that if needed it's possible to cancel further processing (for example setting `RightClickHarvestCheck#success` to false and canceling the event will ensure that no other mod will set it back to `true`).
+The event is cancelable, so that if needed it's possible to cancel further processing (for example setting `RightClickHarvestCheck#success` to `false` and canceling the event will ensure that no other mod will set it back to `true`).
 
 Note that, when this event fires, the age of the crop won't have been determined yet, so even if `true` is returned at the end of this event, the right-click harvest may not happen.  
 Note also that this is the **only** `HarvestWithEaseEvent` that fires on **both** server and client, unlike all other events that fire only server-side, so make sure to return and/or cancel the event the same on both times to avoid desynchronization.
