@@ -20,7 +20,7 @@ dependencies {
   /* 
    * Other dependencies
    */
-  implementation fg.deobf("curse.maven:soulfired-602171:xxxxxxx") // Harvest With Ease dependency, "xxxxxxx" should be replaced with the file ID of the version you need
+  implementation fg.deobf("curse.maven:harvestwithease-602171:xxxxxxx") // Harvest With Ease dependency, "xxxxxxx" should be replaced with the file ID of the version you need
 }
 ```
 Finally, if you're on Forge remember to add the following to your `mods.toml`:
