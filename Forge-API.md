@@ -37,7 +37,9 @@ The default drops are calculated before dispatching the event and already have t
 `HarvestDrops#drops` is where the current list of drops is stored, be aware that further computations may change the elements in it. Since `HarvestDrops#drops` is public and final, it is possible to operate with it as with any other `List` while granting it's never going to be `null`.  
 If you wish to prevent further changes to the list of drops by other mods that may be subscribed to the event, the event is cancelable and canceling it will avoid further computations.
 
-Calling `HarvestDrops#haveDropsChanged()` will return whether the list of drops has changed from its default value.
+Calling `HarvestDrops#haveDropsChanged()` will return whether the list of drops has changed from its default value.  
+Be aware that if you change the drops from their default value, then the other harvested blocks won't drop anything. This is generally not important as Vanilla and most mods only have crops made of a single block, so generally there are no other blocks to harvest. However this becomes important if the crop being harvested is a multi-block crop (e.g. Thermal Cultivation crops) because it means that instead of the whole crop (each block) only the right-clicked part will drop something.  
+If you need to change the drops you should also take care of generating the 
 
 Note that this event is fired **before** resetting the crop age.
 
