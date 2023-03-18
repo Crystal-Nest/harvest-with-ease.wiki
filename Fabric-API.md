@@ -23,6 +23,8 @@ The return value of your listener is the drops to drop, defaulting to what state
 If you do not wish to change the list of drops you should return `HarvestDropsEvent#getDrops()`.  
 Basically what you return is either going to be passed as the current result value to the next listener or, if there are no other listeners, is just going to be returned. If you cancel the event, your return value is guaranteed to be the final return value.
 
+Calling `HarvestDrops#haveDropsChanged()` will return whether the list of drops has changed from its default value.
+
 Note that this event is fired **before** resetting the crop age.
 
 ## `AFTER_HARVEST` event
