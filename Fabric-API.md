@@ -20,6 +20,7 @@ The default drops are calculated before dispatching the event and already have t
 
 The last parameter passed to the listeners of this event is an instance of `HarvestDropsEvent`. It allows to cancel the event, preventing further processing from other listeners, and to peek at the current value that would be returned by this event when terminating.  
 The return value of your listener is the drops to drop, defaulting to what stated above. Be aware that, unless you cancel the event by calling `setCanceled(boolean)`, execution by other listeners may change the final return value.  
+If you do not wish to change the list of drops you should return `HarvestDropsEvent#getDrops()`.  
 Basically what you return is either going to be passed as the current result value to the next listener or, if there are no other listeners, is just going to be returned. If you cancel the event, your return value is guaranteed to be the final return value.
 
 Note that this event is fired **before** resetting the crop age.
