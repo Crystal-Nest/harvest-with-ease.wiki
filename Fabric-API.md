@@ -23,7 +23,9 @@ The return value of your listener is the drops to drop, defaulting to what state
 If you do not wish to change the list of drops you should return `HarvestDropsEvent#getDrops()`.  
 Basically what you return is either going to be passed as the current result value to the next listener or, if there are no other listeners, is just going to be returned. If you cancel the event, your return value is guaranteed to be the final return value.
 
-Calling `HarvestDrops#haveDropsChanged()` will return whether the list of drops has changed from its default value.
+Calling `HarvestDropsEvent#haveDropsChanged()` will return whether the list of drops has changed from its default value.  
+Be aware that if you change the drops from their default value, then the other harvested blocks won't drop anything. This is generally not important as Vanilla and most mods only have crops made of a single block, so generally there are no other blocks to harvest. However this becomes important if the crop being harvested is a multi-block crop (e.g. Thermal Cultivation crops) because it means that instead of the whole crop (each block) only the right-clicked part will drop something.  
+If you need to change the drops you should also take care of this aspect. You can check whether a crop is a multi-block crop by calling `HarvestWithEaseAPI#isTallCrop(World, BlockState, BlockPos)`. This will tell you whether the given crop is made of at least 2 vertically connected blocks.
 
 Note that this event is fired **before** resetting the crop age.
 
