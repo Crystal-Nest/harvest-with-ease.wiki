@@ -38,7 +38,7 @@ If you're on Fabric, add instead the following to your `fabric.mod.json`:
     "fabricloader": ">=loader_version",
     "fabric": "*",
     "minecraft": "minecraft_version",
-    "soulfired": "^6.0.0.0"
+    "harvestwithease": "^6.0.0.0"
     "java": ">=17"
   }
 ```
@@ -51,6 +51,6 @@ Alternatively, if Harvest With Ease should be an optional dependency, add:
     "java": ">=17"
   },
   "suggests": {
-    "soulfired": "^6.0.0.0"
+    "harvestwithease": "^6.0.0.0"
   }
 ```
