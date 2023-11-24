@@ -23,12 +23,12 @@ dependencies {
   implementation fg.deobf("curse.maven:harvestwithease-602171:xxxxxxx") // Harvest With Ease dependency, "xxxxxxx" should be replaced with the file ID of the version you need
 }
 ```
-Finally, if you're on Forge remember to add the following to your `mods.toml`:
+Finally, if you're on Forge/NeoForge remember to add the following to your `mods.toml`:
 ```toml
 [[dependencies.modid]]
-    modId="soulfired"
+    modId="harvestwithease"
     mandatory=true # Set it to false if Harvest With Ease should be an optional dependency
-    versionRange="[6.0.0.0,)" # As the time of writing, 6.0.0.0 is the latest version and the first to include the API
+    versionRange="[8.0.0.0,)" # As the time of writing, 8.0.0.0 is the latest version
     ordering="NONE"
     side="BOTH"
 ```
