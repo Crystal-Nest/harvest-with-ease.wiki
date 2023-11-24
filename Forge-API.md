@@ -1,3 +1,9 @@
+## Multi-harvest and Mono-harvest
+Since version 8.0.0.0 it is possible for a player to right-click harvest multiple crops at the same time in a flat squared area centered on the right-clicked crop.  
+When multi-harvesting, each event described below is fired once for each involved crop.  
+Each event has a property, `first`, that tells whether the current crop is the actual right-clicked crop (the one also at the center of the harvest area).  
+Finally, note that for `HarvestWithEaseServerEvent` events the `hitResult` property is always `null` unless `first` is `true`.
+
 ## `HarvestWithEaseEvent` abstract class
 `HarvestWithEaseEvent` is the abstract class from which all other events of this mod are derived.  
 It extends `PlayerEvent`, which means that a method subscribing to `PlayerEvent` will receive also this event and all of its children.  
