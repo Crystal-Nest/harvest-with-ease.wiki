@@ -1,3 +1,9 @@
+## Multi-harvest and Mono-harvest
+Since version 8.0.0.0 it is possible for a player to right-click harvest multiple crops at the same time in a flat squared area centered on the right-clicked crop.  
+When multi-harvesting, each event described below is fired once for each involved crop.  
+Each event has a parameter, `first`, that tells whether the current crop is the actual right-clicked crop (the one also at the center of the harvest area).  
+Finally, note that for events with the `hitResult` parameter, `hitResult` is always `null` unless `first` is `true`.
+
 ## `HARVEST_CHECK` event
 This event is fired when checking whether the player can harvest the right-clicked crop.  
 When the event fires, the right-clicked block will have been already verified as a crop block, meaning it is either a subclass of `CropBlock`, `NetherWartBlock`, `CocoaBlock` or its identifier is one of the items inside the crops property of this mod configuration file.
