@@ -19,11 +19,13 @@ It contains the following methods:
   Returns whether the given tool has an high enough tier for multi-harvest.  
   Note: this method only checks the tool tier, but does not check whether the tool is a hoe.
 
-* `isTierIn(List<Tier>, String)` / `isTierIn(List<Tier>, Identifier)` / `isTierIn(List<Tier>, Tier)`  
-  Returns whether the given `Tier` is in the given list of tiers.
+* `isTierIn(List<Tier>, String)` / `isTierIn(List<Tier>, ResourceLocation)` / `isTierIn(List<Tier>, Tier)`  
+  Returns whether the given `Tier` is in the given list of tiers.  
+  Note: the `ResourceLocation` overload is available only on Forge/NeoForge.
 
-* `getTierLevel(Tier)` / `getTierLevel(Identifier)` / `getTierLevel(String)`  
-  Returns the level of the given `Tier`.
+* `getTierLevel(Tier)` / `getTierLevel(ResourceLocation)` / `getTierLevel(String)`  
+  Returns the level of the given `Tier`.  
+  Note: the `ResourceLocation` overload is available only on Forge/NeoForge.
 
 * `matchesTier(String, Tier)`  
   Returns whether the given `String` matches the given `Tier`.
