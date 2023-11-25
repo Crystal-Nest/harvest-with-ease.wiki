@@ -39,24 +39,18 @@ Finally, if you're on Forge/NeoForge remember to add the following to your `mods
     side="BOTH"
 ```
 If you're on Fabric, add instead the following to your `fabric.mod.json`:
-```json
+```jsonc
   "depends": {
-    "fabricloader": ">=loader_version",
-    "fabric": "*",
-    "minecraft": "minecraft_version",
-    "harvestwithease": "^6.0.0.0"
-    "java": ">=17"
+    // Other properties
+    "harvestwithease": "^8.0.0.0"
   }
 ```
 Alternatively, if Harvest With Ease should be an optional dependency, add:
-```json
+```jsonc
   "depends": {
-    "fabricloader": ">=loader_version",
-    "fabric": "*",
-    "minecraft": "minecraft_version",
-    "java": ">=17"
+    // Other properties
   },
   "suggests": {
-    "harvestwithease": "^6.0.0.0"
+    "harvestwithease": "^8.0.0.0"
   }
 ```
