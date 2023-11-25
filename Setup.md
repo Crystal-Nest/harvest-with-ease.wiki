@@ -20,7 +20,13 @@ dependencies {
   /* 
    * Other dependencies
    */
-  implementation fg.deobf("curse.maven:harvestwithease-602171:xxxxxxx") // Harvest With Ease dependency, "xxxxxxx" should be replaced with the file ID of the version you need
+  // Harvest With Ease dependency for different loaders, replace "xxxxxxx" with the file ID of the version you need.
+  // Use this on Forge:
+  implementation fg.deobf("curse.maven:harvestwithease-602171:xxxxxxx") 
+  // Use this on Fabric:
+  modImplementation "curse.maven:harvestwithease-602171:xxxxxxx"
+  // Use this on NeoForge:
+  api "curse.maven:harvestwithease-602171:xxxxxxx"
 }
 ```
 Finally, if you're on Forge/NeoForge remember to add the following to your `mods.toml`:
