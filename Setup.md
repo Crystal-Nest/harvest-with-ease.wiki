@@ -1,4 +1,4 @@
-## Adding Harvest With Ease as a dependency
+## Add as a dependency
 Harvest With Ease mod files are hosted by CurseForge, so to add it as a dependency you can follow the tutorial on [CurseMaven](https://www.cursemaven.com/).  
 In short, here's an example of the code to put in your `build.gradle` file:  
 ```groovy
