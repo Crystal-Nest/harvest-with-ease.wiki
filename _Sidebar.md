@@ -3,7 +3,7 @@
 * [Adding Harvest With Ease as a dependency](https://github.com/Nyphet/harvest-with-ease/wiki/Setup#adding-harvest-with-ease-as-a-dependency)
 ## [Common API](https://github.com/Nyphet/harvest-with-ease/wiki/Common-API)
 * [`HarvestWithEaseAPI`](https://github.com/Nyphet/harvest-with-ease/wiki/Common-API#harvestwitheaseapi)
-## [NeoForge / Forge Events](https://github.com/Nyphet/harvest-with-ease/wiki/Forge-API)
+## [NeoForge / Forge Events](https://github.com/Crystal-Nest/harvest-with-ease/wiki/(Neo)Forge-API)
 * [Multi-harvest and Mono-harvest](https://github.com/Nyphet/harvest-with-ease/wiki/Forge-API#multi-harvest-and-mono-harvest)
 * [`HarvestWithEaseEvent` abstract class](https://github.com/Nyphet/harvest-with-ease/wiki/Forge-API#harvestwitheaseevent-abstract-class)
 * [`RightClickHarvestCheck` event](https://github.com/Nyphet/harvest-with-ease/wiki/Forge-API#rightclickharvestcheck-event)
