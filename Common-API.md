@@ -51,7 +51,7 @@ These interfaces specify the interaction side (server or both) and may optionall
 ### `HarvestCheckEvent`
 
 Fired on both sides, determines whether right-click harvesting is permitted.  
-As soon as the first listener returns `false`, the event is canceled and so is the harvest.  
+As soon as any listener returns `false`/calls `preventHarvest()`, the event is canceled and so is the harvest.  
 Therefore, your listener might not always be called and should not produce any side effects.
 
 When the event fires, the right-clicked block is guaranteed to be a crop block, meaning `HarvestUtils#isCrop(Block)` returns `true`.  
