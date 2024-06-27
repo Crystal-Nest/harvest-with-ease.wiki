@@ -7,3 +7,5 @@
 ## [Fabric events](https://github.com/Crystal-Nest/harvest-with-ease/wiki/Fabric-events)
 * [Events](https://github.com/Crystal-Nest/harvest-with-ease/wiki/Fabric-events#events)
 * [Priority](https://github.com/Crystal-Nest/harvest-with-ease/wiki/Fabric-events#priority)
+## [(Neo)Forge events](https://github.com/Crystal-Nest/harvest-with-ease/wiki/(Neo)Forge-events)
+* [Events](https://github.com/Crystal-Nest/harvest-with-ease/wiki/(Neo)Forge-events#events)
