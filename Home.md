@@ -8,7 +8,7 @@ Here you can learn how to use the API and events that come with HWE API, or how 
 It supports nearly all modded crops by default, but if you encounter any unusual interactions, this wiki is your go-to resource!  
 Here you can learn how to use the API and events HWE provides to seamlessly integrate your mod, or how to disable HWE from interacting with any crop that shouldn't be right-click harvested.
 
-This Wiki is current as of version **9.0.0**.  
+This Wiki is current as of version **9.0.1**.  
 A working knowledge of Java and various mod loaders is **required**.  
 The API is thoroughly documented with extensive Javadoc throughout the code.
 
