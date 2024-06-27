@@ -9,7 +9,8 @@ Since HWE is built on a MultiLoader environment, you can depend on it regardless
 In your root `build.gradle` add the following repository:
 ```groovy
 repositories {
-  maven { url = "https://jitpack.io" } // Required only for 1.18.2
+  // Required only for 1.18.2
+  maven { url = "https://jitpack.io" }
   // Crystal Nest repository where Harvest with ease is hosted.
   maven {
     name = "Crystal Nest"
