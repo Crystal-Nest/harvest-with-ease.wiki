@@ -37,7 +37,7 @@ Make sure to point to the latest version.
 In your common `build.gradle` add the following dependency:
 ```groovy
 dependencies {
-  implementation "it.crystalnest:harvest-with-ease-common:${minecraft_version}-${hwe_version}"
+  implementation "it.crystalnest:harvest-with-ease-common:$minecraft_version-$hwe_version"
 }
 ```
 
@@ -49,7 +49,7 @@ dependencies {
   In your fabric `build.gradle` add the following dependency:
   ```groovy
   dependencies {
-    modImplementation "it.crystalnest:harvest-with-ease-fabric:${minecraft_version}-${hwe_version}"
+    modImplementation "it.crystalnest:harvest-with-ease-fabric:$minecraft_version-$hwe_version"
   }
   ```
 </details>
@@ -60,7 +60,7 @@ dependencies {
   In your neoforge `build.gradle` add the following dependency:
   ```groovy
   dependencies {
-    implementation "it.crystalnest:harvest-with-ease-neoforge:${minecraft_version}-${hwe_version}"
+    implementation "it.crystalnest:harvest-with-ease-neoforge:$minecraft_version-$hwe_version"
   }
   ```
 
@@ -73,7 +73,9 @@ dependencies {
   In your forge `build.gradle` add the following dependency:
   ```groovy
   dependencies {
-    implementation fg.deobf("it.crystalnest:harvest-with-ease-forge:${minecraft_version}-${hwe_version}")
+    // Forge deobfuscation strips dependencies, so you need to import Cobweb too. If missing, add the version property and set it to 1.0.0
+    implementation fg.deobf("it.crystalnest:cobweb-forge:$minecraft_version-$cobweb_version")
+    implementation fg.deobf("it.crystalnest:harvest-with-ease-forge:$minecraft_version-$hwe_version")
   }
   ```
 
@@ -118,7 +120,7 @@ Depending on the mod loader, you need to declare HWE dependency in different way
   ```toml
   [[dependencies.${mod_id}]]
     modId = "harvest_with_ease"
-    mandatory = true # Change this to false if Soul Fire'd is not required.
+    mandatory = true # Change this to false if Harvest with ease is not required.
     versionRange = "[${hwe_version},)"
     ordering = "NONE"
     side = "BOTH"
