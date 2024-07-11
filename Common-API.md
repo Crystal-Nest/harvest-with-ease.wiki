@@ -28,7 +28,12 @@ Below is a description of each field/method in the class. All methods are also d
   Checks whether the crop specified by the given block state is a _tall crop_, defined as a crop consisting of multiple vertically connected blocks of the same type. Note that, although this is the most common and generalized implementation of a _tall crop_, other implementations may exist.
 
 * `isTierForMultiHarvest(TieredItem)`:  
-  Uses [Cobweb Tool Tiers API](https://github.com/Crystal-Nest/cobweb/wiki/Common-API#tool-tiers) to check whether the given item can perform multi-harvest.
+  Uses [Cobweb Tool Tiers API](https://github.com/Crystal-Nest/cobweb/wiki/Common-API#tool-tiers) to check whether the given item can perform multi-harvest.  
+  **Since Minecraft 1.21**, uses custom logic based on the mod configuration.
+
+* `getTierLevel(TieredItem)`:  
+  **Available only since Minecraft 1.21**, needed because Minecraft removed the concept of tier levels.  
+  Returns the tier level based on the mod configuration.
 
 ## Events
 
