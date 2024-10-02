@@ -108,7 +108,7 @@ Depending on the mod loader, you need to declare HWE dependency in different way
     # Change this field to use Forge syntax if on 1.20.2
     type = "required"
     versionRange = "[${hwe_version},)"
-    ordering = "NONE"
+    ordering = "AFTER"
     side = "BOTH"
   ```
 </details>
@@ -122,7 +122,7 @@ Depending on the mod loader, you need to declare HWE dependency in different way
     modId = "harvest_with_ease"
     mandatory = true # Change this to false if Harvest with ease is not required.
     versionRange = "[${hwe_version},)"
-    ordering = "NONE"
+    ordering = "AFTER"
     side = "BOTH"
   ```
 </details>
