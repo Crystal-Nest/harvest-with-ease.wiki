@@ -28,7 +28,7 @@ repositories {
 
 In your `gradle.properties` add this line:
 ```groovy
-hwe_version = 9.0.0
+hwe_version = 9.4.0
 ```
 Make sure to point to the latest version.
 
