@@ -37,16 +37,16 @@ Multiplier for the exhaustion caused when right-click harvesting (0 to disable, 
 Testing is advised. Follow the table below for some approximate info (note that a player has up to 20 hunger points):
 | Multiplier value | Hunger points per crop harvested | Crops required to deplete 1 hunger/saturation point |
 |:-----------------|:---------------------------------|:----------------------------------------------------|
-| 0                | 0                                | -                                                   |
-| 1                | 0.001                            | 800                                                 |
-| 5                | 0.006                            | 160                                                 |
-| 10               | 0.013                            | 80                                                  |
-| 50               | 0.063                            | 16                                                  |
-| 100              | 0.125                            | 8                                                   |
-| 200              | 0.25                             | 4                                                   |
-| 400              | 0.5                              | 2                                                   |
+| 0.0              | 0                                | -                                                   |
+| 1.0              | 0.001                            | 800                                                 |
+| 5.0              | 0.006                            | 160                                                 |
+| 10.0             | 0.013                            | 80                                                  |
+| 50.0             | 0.063                            | 16                                                  |
+| 100.0            | 0.125                            | 8                                                   |
+| 200.0            | 0.25                             | 4                                                   |
+| 400.0            | 0.5                              | 2                                                   |
 
-Must be a number between `0` and `400` (inclusive, decimal values allowed).  
+Must be a number between `0.0` and `400.0` (inclusive, decimal values allowed).  
 Defaults to `1.0`
 
 ### `exp on harvest`
