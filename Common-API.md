@@ -9,8 +9,8 @@ Below is a description of each field/method in the class. All methods are also d
 * `TagKey<Block> BLACKLIST`:  
   Block tag key for HWE blacklist tag, used in conjunction with the `blacklist` configuration option to determine which crops are excluded from right-click harvesting.
 
-* `isBlacklisted(BlockState)`:  
-  Determines if the given block is excluded from right-click harvesting because it's either in the `blacklist` block tag or in the `blacklist` configuration option.
+* `isAllowed(BlockState)`:  
+  Determines if the given block is allowed to be right-click harvested because it's neither in the `blacklist` block tag nor in the `blacklist` configuration option.
 
 * `isCrop(Block)`:  
   Checks whether the given block is considered as a crop for the purpose of right-click harvesting.
@@ -29,11 +29,13 @@ Below is a description of each field/method in the class. All methods are also d
 
 * `isTierForMultiHarvest(TieredItem)`:  
   Uses [Cobweb Tool Tiers API](https://github.com/Crystal-Nest/cobweb/wiki/Common-API#tool-tiers) to check whether the given item can perform multi-harvest.  
-  **Since Minecraft 1.21**, uses custom logic based on the mod configuration.
+  **Since Minecraft 1.21**, uses custom logic based on the mod configuration.  
+  **Since Minecraft 1.21.3**, `DiggerItem` is used instead of `TieredItem.
 
 * `getTierLevel(TieredItem)`:  
   **Available only since Minecraft 1.21**, needed because Minecraft removed the concept of tier levels.  
   Returns the tier level based on the mod configuration.
+  **Since Minecraft 1.21.3**, `DiggerItem` is used instead of `TieredItem.
 
 ## Events
 
