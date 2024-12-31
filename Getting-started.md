@@ -12,9 +12,16 @@ repositories {
   // Required only for 1.18.2
   maven { url = "https://jitpack.io" }
   // Crystal Nest repository where Harvest with ease is hosted.
-  maven {
-    name = "Crystal Nest"
-    url = "https://maven.crystalnest.it"
+  exclusiveContent {
+    forRepository {
+      maven {
+        name = "Crystal Nest"
+        url = "https://maven.crystalnest.it"
+      }
+    }
+    filter {
+      includeGroup "it.crystalnest"
+    }
   }
   // Fuzs repository where Harvest with ease required dependency FCAP is hosted.
   maven {
